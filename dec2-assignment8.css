@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+.hero {
+  background: linear-gradient(120deg, #dceeff, #f8f9fa);
+}
+
+.hero p:first-child {
+  letter-spacing: 2px;
+}
+
+.hero img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.card-img-top {
+  height: 210px;
+  object-fit: cover;
+}
+
+.card {
+  border: 0;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  transition: 0.2s;
+}
+
+#about {
+  background-color: #fff4cc;
+}
+
+@media (max-width: 767px) {
+  .hero img {
+    height: 260px;
+  }
+}
