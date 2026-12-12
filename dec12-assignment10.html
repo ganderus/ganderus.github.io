@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Carry | Assignment 10 - Version 1</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="dec12-assignment10.css">
+</head>
+<body data-version="1">
+  <nav class="navbar site-nav" aria-label="Main navigation">
+    <a class="navbar-brand" href="#home">City Carry</a>
+    <ul class="nav">
+      <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+      <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+    </ul>
+    <span class="cart">Cart (<span id="cart-count">0</span>)</span>
+  </nav>
+  <main id="home">
+    <header class="intro">
+      <p class="eyebrow">EVERYDAY ESSENTIALS</p>
+      <h1>All Products</h1>
+      <p>Two simple bags for your daily life.</p>
+      <p class="version">Version 1: Order summary · <a href="dec12-assignment10-v2.html">Switch to Version 2</a></p>
+      <p>Choose a product and enter a quantity from 1 to 10.</p>
+    </header>
+    <section class="products" id="products" aria-label="Products">
+    <article class="product">
+      <button type="button" class="product-photo" data-open-dialog="#backpackDialog" aria-label="View City Backpack details">
+        <img src="dec12-backpack.svg" alt="City Backpack">
+      </button>
+      <div class="product-info">
+        <h2>City Backpack</h2>
+        <p>Olive green · 18 L</p>
+        <p>A simple everyday backpack for school and short trips.</p>
+        <span class="price">$39.99</span>
+        <p class="hint">Click the picture for more details.</p>
+      </div>
+    </article>
+    <article class="product">
+      <button type="button" class="product-photo" data-open-dialog="#toteDialog" aria-label="View Canvas Tote details">
+        <img src="dec12-tote.svg" alt="Canvas Tote">
+      </button>
+      <div class="product-info">
+        <h2>Canvas Tote</h2>
+        <p>Sand beige · 12 L</p>
+        <p>A lightweight bag for books, shopping and everyday use.</p>
+        <span class="price">$24.99</span>
+        <p class="hint">Click the picture for more details.</p>
+      </div>
+    </article>
+    </section>
+    <p id="cart-message" role="status"></p>
+  </main>
+  <footer id="about">City Carry | Umut Gander | ET710 Assignment 10</footer>
+
+  <dialog class="dialog product-dialog" id="backpackDialog" aria-labelledby="backpackTitle">
+    <div class="dialog-header">
+      <h2 class="dialog-title" id="backpackTitle">City Backpack</h2>
+      <button type="button" class="close-button" data-close-dialog aria-label="Close">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <img src="dec12-backpack.svg" alt="City Backpack">
+      <p>A simple everyday backpack for school and short trips.</p>
+      <ul>
+        <li>Adjustable shoulder straps</li>
+        <li>Front zipper pocket</li>
+        <li>Padded laptop sleeve</li>
+      </ul>
+      <p class="price">$39.99</p>
+      <form class="order" data-product="City Backpack" data-price="39.99" novalidate>
+        <label for="backpackQty">Qty:</label>
+        <input id="backpackQty" type="number" min="1" max="10" step="1" placeholder="1-10" required>
+        <button type="submit" class="add-button">Add to Cart</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="dialog product-dialog" id="toteDialog" aria-labelledby="toteTitle">
+    <div class="dialog-header">
+      <h2 class="dialog-title" id="toteTitle">Canvas Tote</h2>
+      <button type="button" class="close-button" data-close-dialog aria-label="Close">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <img src="dec12-tote.svg" alt="Canvas Tote">
+      <p>A lightweight bag for books, shopping and everyday use.</p>
+      <ul>
+        <li>Strong canvas fabric</li>
+        <li>Two long handles</li>
+        <li>Inside storage pocket</li>
+      </ul>
+      <p class="price">$24.99</p>
+      <form class="order" data-product="Canvas Tote" data-price="24.99" novalidate>
+        <label for="toteQty">Qty:</label>
+        <input id="toteQty" type="number" min="1" max="10" step="1" placeholder="1-10" required>
+        <button type="submit" class="add-button">Add to Cart</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="dec12-assignment10.js"></script>
+</body>
+</html>
