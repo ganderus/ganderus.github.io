@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ET710 Final Exam - Umut Gander</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="dec-17-final-exam.css">
+</head>
+<body>
+  <main class="exam-wrap">
+    <section class="mb-5">
+      <h2>Name: Umut Gander</h2>
+      <h3>Email: <a href="mailto:ganderumut@gmail.com">ganderumut@gmail.com</a></h3>
+
+      <div class="answer-list mt-4">
+        <p>1. A, D, E</p>
+        <p>2. A, B, C, D, H</p>
+        <p>3. A</p>
+        <p>4. C</p>
+        <p>5. A, B, E</p>
+        <p>6. C, E</p>
+        <p>7. B, C, E, F</p>
+        <p>8. B, D</p>
+        <p>9. A</p>
+        <p>10. B</p>
+        <p>11. A, B, D</p>
+        <p>12. C</p>
+      </div>
+    </section>
+
+    <section class="question-block" id="q13">
+      <h2 class="question-title">13. Responsive Web Design</h2>
+      <p><strong>Methods in the order learned:</strong> liquid/percentage layouts, positioning and floats, responsive CSS with media queries, CSS Flexbox/Grid, and Bootstrap responsive grid.</p>
+      <p><strong>How they help:</strong> Percentage widths resize proportionally with the browser. Floats and positioning arrange blocks. Media queries adjust styles at specific screen-width breakpoints. Flexbox and Grid dynamically align and wrap elements. Bootstrap provides a 12-column responsive grid and breakpoint classes for rapid mobile-first layouts.</p>
+      <p><strong>Preferred method:</strong> For a simple responsive 2 &times; 1 layout, I prefer a flexible CSS layout with a media query because it is concise and easy to control.</p>
+
+      <div class="q13-demo">
+        <div class="q13-col bg-light">Column 1</div>
+        <div class="q13-col bg-secondary text-white">Column 2</div>
+      </div>
+    </section>
+
+    <section class="question-block" id="q14">
+      <h2 class="question-title">14. 50% Centered Block + Burger Button + Two Tabs</h2>
+      <div class="q14-row">
+        <div class="q14-block rounded shadow">
+          <div class="q14-top">
+            <div class="q14-left">
+              <img src="dec-17-nyc-logo.png" alt="NYC logo" class="q14-logo">
+              <button class="btn btn-light btn-sm" type="button">Login/Sign up</button>
+            </div>
+            <div class="q14-right">
+              <input class="form-control form-control-sm q14-search" type="search" placeholder="Search">
+              <button class="btn btn-secondary btn-sm" id="burgerButton" type="button" aria-label="Toggle tabs">&#9776;</button>
+            </div>
+          </div>
+
+          <div class="q14-tabs bg-light rounded shadow" id="twoTabs">
+            <ul class="nav nav-tabs">
+              <li class="nav-item"><a class="nav-link active" href="#q18">Events</a></li>
+              <li class="nav-item"><a class="nav-link" href="#q14">Places</a></li>
+            </ul>
+          </div>
+
+          <div class="q14-center rounded">
+            <h2 class="q14-heading">New York City</h2>
+            <a class="btn btn-link fw-semibold q14-link" href="#q18">Explore Events</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="question-block" id="q15">
+      <h2 class="question-title">15. Responsive Bootstrap Layout</h2>
+      <div class="container border border-primary q15-box p-0">
+        <div class="row g-0">
+          <div class="col-md-6 border border-primary rounded p-2 text-center">
+            <img src="dec-17-basketball.png" class="img-fluid q15-img" alt="Spalding Basketball">
+          </div>
+          <div class="col-md-6"></div>
+        </div>
+        <div class="row g-0 q15-lower">
+          <div class="col-md-6"></div>
+          <div class="col-md-6 border border-primary rounded p-2 text-center">
+            <img src="dec-17-ft.jpg" class="img-fluid q15-img" alt="Soccer ball">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="question-block" id="q16">
+      <h2 class="question-title">16. Animated Block</h2>
+      <div class="q16-stage">
+        <img src="dec-17-football.jfif" class="q16-ball" alt="Animated football">
+      </div>
+    </section>
+
+    <section class="question-block" id="q17">
+      <h2 class="question-title">17. 4-by-1 Layout + Modal + Hover Effects</h2>
+      <div class="q17-area">
+        <div class="row row-cols-1 row-cols-md-4 g-4 text-center">
+          <div class="col q17-item">
+            <div class="card q17-card border-primary h-100">
+              <img src="dec-17-football.jfif" class="card-img-top q17-img" alt="Football">
+              <div class="card-body d-flex flex-column align-items-center">
+                <h3 class="card-title">Product 1</h3>
+                <p class="card-text mb-1">description 1</p>
+                <p class="card-text mb-2">description 1</p>
+                <a href="#" class="d-block mb-3">link1</a>
+                <button class="btn btn-info mt-auto" data-bs-toggle="modal" data-bs-target="#productModal" data-title="BS modal window title1" data-text="BS modal window text1" data-image="dec-17-football.jfif">check more</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col q17-item">
+            <div class="card q17-card border-danger h-100">
+              <img src="dec-17-bk.png" class="card-img-top q17-img" alt="Basketball">
+              <div class="card-body d-flex flex-column align-items-center">
+                <h3 class="card-title">Product 2</h3>
+                <p class="card-text mb-2">description 2</p>
+                <a href="#" class="d-block mb-3">link2</a>
+                <button class="btn btn-danger mt-auto" data-bs-toggle="modal" data-bs-target="#productModal" data-title="BS modal window title2" data-text="BS modal window text2" data-image="dec-17-bk.png">check more</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col q17-item">
+            <div class="card q17-card border-danger h-100">
+              <img src="dec-17-ft.jpg" class="card-img-top q17-img" alt="Soccer ball">
+              <div class="card-body d-flex flex-column align-items-center">
+                <h3 class="card-title">Product 3</h3>
+                <p class="card-text mb-2">description 3</p>
+                <a href="#" class="d-block mb-3">link3</a>
+                <button class="btn btn-info mt-auto" data-bs-toggle="modal" data-bs-target="#productModal" data-title="BS modal window title3" data-text="BS modal window text3" data-image="dec-17-ft.jpg">check more</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col q17-item">
+            <div class="card q17-card border-danger h-100">
+              <img src="dec-17-tns.png" class="card-img-top q17-img" alt="Tennis ball">
+              <div class="card-body d-flex flex-column align-items-center">
+                <h3 class="card-title">Product 4</h3>
+                <p class="card-text mb-2">description 4</p>
+                <a href="#" class="d-block mb-3">link4</a>
+                <button class="btn btn-danger mt-auto" data-bs-toggle="modal" data-bs-target="#productModal" data-title="BS modal window title4" data-text="BS modal window text4" data-image="dec-17-tns.png">check more</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title" id="productModalLabel">BS modal window title1</h2>
+              <button type="button" class="btn btn-warning fw-bold" data-bs-dismiss="modal" aria-label="Close">X</button>
+            </div>
+            <div class="modal-body text-center">
+              <p id="productModalText" class="text-start">BS modal window text1</p>
+              <img id="productModalImage" src="dec-17-football.jfif" alt="Product" class="img-fluid q17-modal-img">
+            </div>
+            <div class="modal-footer">This is a modal footer</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="question-block mb-5" id="q18">
+      <h2 class="question-title">18. Bonus - JavaScript Reservation</h2>
+      <div class="q18-box rounded">
+        <h2>NYC Event</h2>
+        <img src="dec-17-nyc.jfif" alt="New York City" class="q18-hero-img">
+
+        <form id="reservationForm" novalidate>
+          <div class="q18-line">
+            <label class="btn btn-info btn-sm" for="attending">Would you like to make a Pizza Night reservation for the upcoming date in NYC?</label>
+            <select class="form-select form-select-sm w-auto" id="attending">
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+            </select>
+          </div>
+
+          <div class="q18-line">
+            <span class="btn btn-info btn-sm">Your Name</span>
+            <input class="form-control form-control-sm w-auto" id="firstName" type="text" placeholder="First Name">
+            <input class="form-control form-control-sm w-auto" id="lastName" type="text" placeholder="Last Name">
+          </div>
+
+          <div class="q18-line">
+            <label class="btn btn-info btn-sm" for="eventDate">Choose the nearest Friday:</label>
+            <input class="form-control form-control-sm w-auto" id="eventDate" type="date">
+          </div>
+
+          <button class="btn btn-success mt-2 px-4" type="submit">submit</button>
+          <p id="reservationResult" class="mt-3 fw-bold" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="dec-17-final-exam.js"></script>
+</body>
+</html>
