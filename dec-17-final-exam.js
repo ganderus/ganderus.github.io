@@ -1,53 +1,27 @@
-const burgerButton = document.getElementById("burgerButton");
-const twoTabs = document.getElementById("twoTabs");
+let burgerBtn = document.querySelector("#burgerBtn");
+let menuTabs = document.querySelector("#menuTabs");
 
-if (burgerButton && twoTabs) {
-  burgerButton.addEventListener("click", () => {
-    twoTabs.classList.toggle("show");
-  });
-}
+burgerBtn.addEventListener("click", function() {
+  menuTabs.classList.toggle("open");
+});
 
-const productModal = document.getElementById("productModal");
-if (productModal) {
-  productModal.addEventListener("show.bs.modal", (event) => {
-    const triggerBtn = event.relatedTarget;
-    if (!triggerBtn) return;
+let submitBtn = document.querySelector("#submitBtn");
+let resultText = document.querySelector("#resultText");
 
-    const title = triggerBtn.getAttribute("data-title");
-    const text = triggerBtn.getAttribute("data-text");
-    const image = triggerBtn.getAttribute("data-image");
+submitBtn.addEventListener("click", function() {
+  let attending = document.querySelector("#attending").value;
+  let firstName = document.querySelector("#firstName").value.trim();
+  let lastName = document.querySelector("#lastName").value.trim();
+  let eventDate = document.querySelector("#eventDate").value;
 
-    document.getElementById("productModalLabel").textContent = title;
-    document.getElementById("productModalText").textContent = text;
-    const modalImg = document.getElementById("productModalImage");
-    modalImg.src = image;
-    modalImg.alt = title;
-  });
-}
+  let onlyLetters = /^[A-Za-z ]+$/;
+  let goodName = onlyLetters.test(firstName) && onlyLetters.test(lastName);
 
-const reservationForm = document.getElementById("reservationForm");
-const reservationResult = document.getElementById("reservationResult");
-
-if (reservationForm) {
-  reservationForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const attending = document.getElementById("attending").value;
-    const firstName = document.getElementById("firstName").value.trim();
-    const lastName = document.getElementById("lastName").value.trim();
-    const eventDate = document.getElementById("eventDate").value;
-
-    const namePattern = /^[A-Za-z\s]+$/;
-    const isNameValid = namePattern.test(firstName) && namePattern.test(lastName);
-    const isDateValid = eventDate === "2026-12-18";
-
-    if (attending === "Yes" && isNameValid && isDateValid) {
-      reservationResult.textContent =
-        "Reservation for Pizza Night on Dec 18 at 7:00 PM at Pier 88 is received.";
-      reservationResult.style.color = "#0f5132";
-    } else {
-      reservationResult.textContent = "Invalid Reservation.";
-      reservationResult.style.color = "#842029";
-    }
-  });
-}
+  if (attending === "Yes" && goodName && eventDate === "2026-12-18") {
+    resultText.textContent = "Reservation for Pizza Night on Dec 18 at 7:00 PM at Pier 88 is received.";
+    resultText.style.color = "green";
+  } else {
+    resultText.textContent = "Invalid Reservation.";
+    resultText.style.color = "red";
+  }
+});
